@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOID | The Obsidian Gallery</title>
+    <meta name="description" content="A curated archive of art history's most disturbing and haunting masterpieces.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Archive Breach Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <p id="loader-text" class="glitch" data-text="INITIALISING BREACH...">INITIALISING BREACH...</p>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- Entry Trigger -->
+    <div id="entry-overlay">
+        <button id="entry-btn" class="glitch" data-text="[ ENTER THE VOID ]">[ ENTER THE VOID ]</button>
+    </div>
+
+    <div id="flashlight"></div>
+    <div class="noise"></div>
+    <div class="blood-splatter-container"></div>
+    <div class="whisper-container"></div>
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-symbol">
+                <svg viewBox="0 0 100 100" class="void-icon">
+                    <defs>
+                        <linearGradient id="chrome-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#440000" />
+                            <stop offset="40%" style="stop-color:#8b0000" />
+                            <stop offset="50%" style="stop-color:#ff3333" />
+                            <stop offset="60%" style="stop-color:#8b0000" />
+                            <stop offset="100%" style="stop-color:#220000" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" class="outer-ring" />
+                    <circle cx="50" cy="50" r="20" class="inner-void" />
+                    <path d="M50 5 L50 20 M50 80 L50 95 M5 50 L20 50 M80 50 L95 50" class="logo-spikes" />
+                </svg>
+            </div>
+            <h1 class="hero-title">VOID</h1>
+            <p class="hero-subtitle">The Obsidian Gallery</p>
+        </div>
+        <div class="scroll-indicator">Descent to the Abyss</div>
+    </header>
+
+    <main>
+        <section class="gallery-grid">
+            <!-- Saturn Devouring His Son -->
+            <div class="art-card" id="saturn">
+                <img src="saturn.jfif" alt="Saturn Devouring His Son" class="art-image">
+                <div class="art-info">
+                    <h2 class="art-title">Saturn Devouring His Son</h2>
+                    <p class="art-artist">Francisco Goya, c. 1819–1823</p>
+                </div>
+            </div>
+
+            <!-- The Nightmare -->
+            <div class="art-card" id="nightmare">
+                <img src="the nightmare.jfif" alt="The Nightmare" class="art-image">
+                <div class="art-info">
+                    <h2 class="art-title">The Nightmare</h2>
+                    <p class="art-artist">Henry Fuseli, 1781</p>
+                </div>
+            </div>
+
+            <!-- Screaming Pope -->
+            <div class="art-card" id="pope">
+                <img src="the scremeing pope.jfif" alt="Study after Velázquez's Portrait of Pope Innocent X" class="art-image">
+                <div class="art-info">
+                    <h2 class="art-title">The Screaming Pope</h2>
+                    <p class="art-artist">Francis Bacon, 1953</p>
+                </div>
+            </div>
+
+            <!-- Dante and Virgil -->
+            <div class="art-card" id="dante">
+                <img src="dante.jfif" alt="Dante and Virgil in Hell" class="art-image">
+                <div class="art-info">
+                    <h2 class="art-title">Dante and Virgil in Hell</h2>
+                    <p class="art-artist">William-Adolphe Bouguereau, 1850</p>
+                </div>
+            </div>
+
+            <!-- The Face of War -->
+            <div class="art-card" id="war">
+                <img src="face od war.jfif" alt="The Face of War" class="art-image">
+                <div class="art-info">
+                    <h2 class="art-title">The Face of War</h2>
+                    <p class="art-artist">Salvador Dalí, 1940</p>
+                </div>
+            </div>
+
+            <!-- The Flayed Marsyas -->
+            <div class="art-card" id="marsyas">
+                <img src="frayed.jfif" alt="The Flayed Marsyas" class="art-image">
+                <div class="art-info">
+                    <h2 class="art-title">The Flayed Marsyas</h2>
+                    <p class="art-artist">Titian, c. 1570–1576</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 VOID ARCHIVE | SOME SECRETS ARE BETTER LEFT IN THE DARK</p>
+    </footer>
+
+    <div class="modal-overlay" id="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <div class="modal-image-container">
+                <img src="" alt="" class="modal-image" id="modalImg">
+            </div>
+            <div class="modal-text">
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-meta" id="modalMeta"></p>
+                <div style="height: 2px; background: var(--accent-color); width: 50px; margin: 1.5rem 0;"></div>
+                <p class="modal-description" id="modalDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
